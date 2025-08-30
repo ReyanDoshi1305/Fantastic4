@@ -1,0 +1,23 @@
+[project]
+name = "backend_ai"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Prayag Prajapati",email = "prayagprajapati.17@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard] (>=0.116.1,<0.117.0)",
+    "clerk-backend-api (>=3.3.0,<4.0.0)",
+    "sqlalchemy (>=2.0.43,<3.0.0)",
+    "firebase-admin (>=7.1.0,<8.0.0)",
+    "psycopg2 (>=2.9.10,<3.0.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
