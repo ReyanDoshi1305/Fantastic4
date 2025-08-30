@@ -1,1 +1,59 @@
-# Fantastic4
+# Fantastic4:
+GuardianGroves:
+
+
+- Phone app
+	- takes geotag photos
+	- takes the geotagged photos and upload them to cloud to verify historical data using satellite imagery (upto 5yrs)
+	- Show Leaderboard
+	- show users with credit point
+	- When offline saves to local storage nd when online syncs to cloud service 
+- Credit Points:
+	- Ability to buy real world kits for fixing infra of user's domain (like kits to repair fisherman nets...)
+	- Validity - 2yrs
+- backend
+	- Geotagged photos need to be verified here
+	- Check location and scan photos for:
+		- No. of peoples
+		- Photos is valid or not 
+		- Segregate faces
+		- check for any deforestation tools (JCB, chainsaws...), ignore govt covered deforestation
+		- Check for AI gen images (deduct points for false images)
+		- Location should be unique for every person(ie, each person should not repeat within a set time) .
+		- If multiple reports found increase the confidence of report
+	- Issue credits based on the criterion:
+		- Area covered by deforestation
+		- deduct points if AI images or same photo being re uploaded
+	- Aggregate Leaderboard data
+- Dashboard (only for authorities)
+	- React website
+	- Without login show what the service offers like (background of Mangroves, why they are needed, how this app fixes it, and show its benefits to general public...)
+	- Interacts with backend to fetch reported incidents
+	- Status reporting
+		- initiation page:
+			- Seggregated faces
+			- No. of reports for same location
+			- No. of peoples or deforestation tools detected
+			- How long is the deforestation going on for
+		- reporting status:
+			- N number of stages
+			- textbox for report info and attach images
+		- Completion of report
+		- Download as pdf
+	- Show Choropleth map (heatmap) showing statistical data of which region more reports are coming up to upvote the reports for that location
+	- Incident timeline
+	- Remove user credits manually if anamoly detected by admin
+- Tech:
+	- App in Tauri with react
+	- Dashboard React Vite app
+	- Auth using Clerk 
+	- Backend in Python using FastAPI
+	- Python AI model
+	- deployment of backend on render.io
+	- dockerfile for backend
+	- PostgresSQL and PostGIS
+	- Firebase for Image uploads
+	- Google Earth engine for satellite validation
+	- Pillow and imagehash
+	- SQLAlchemy and GeoAlchemy
+	- D3.js
